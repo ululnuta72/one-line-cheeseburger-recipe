@@ -6,7 +6,7 @@
 
 > Toast a soft bun golden, sear a thin 45g beef patty 40 seconds a side, salt it, melt American cheese on top, add 2 pickles, diced onion, ketchup and mustard.
 
-It lands because it follows the classic fast-food build in cooking order — golden soft bun, thin seared patty with a real weight and timing, melted American cheese, then the exact tangy finish of pickles, diced onion, ketchup and mustard — so it reads as a recipe you could actually make, not just a list of ingredients.
+Why this wording works: it walks through the sandwich in the sequence a cook would actually follow, and it pins down the details that make a fast-food cheeseburger taste like itself — a small, thin patty cooked fast, cheese melted over the top rather than laid on cold, and a short, sharp finish of pickle, onion, ketchup and mustard instead of a long topping list. Nothing in the sentence is decorative; every clause either tells you what to do or how much of it to use.
 
 ## Run locally
 
@@ -15,4 +15,4 @@ MAKEFUN_OUTPUT_DIR=/tmp/cheese-out python3 main.py
 cat /tmp/cheese-out/entry.txt
 ```
 
-Without `MAKEFUN_OUTPUT_DIR` set (or if it is empty), the program writes to `/output/entry.txt`. It prints the line to stdout as well.
+Point `MAKEFUN_OUTPUT_DIR` at any folder and the script creates it if needed, then saves the sentence as `entry.txt` inside it. Leave the variable unset (or blank) and the file goes to `/output/entry.txt` instead. Either way, the same sentence is also printed to the terminal so you can see exactly what was written.
